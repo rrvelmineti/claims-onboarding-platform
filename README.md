@@ -1,3 +1,9 @@
+> **Superseded by [ai-portfolio/products/claims-onboarding](https://github.com/rrvelmineti/ai-portfolio/tree/main/products/claims-onboarding).**
+> The claims onboarding work continues there, rebuilt on a shared platform (auth and audit, model gateway,
+> guardrails, observability) with a live demo. This repository is kept as the original app and is no longer
+> updated. The Query Desk CSV review in this repository is described in
+> [ai-portfolio/products/query-desk](https://github.com/rrvelmineti/ai-portfolio/tree/main/products/query-desk).
+
 # AI Pipeline Assistant · claims onboarding and CSV review
 
 Tools for the work an implementation team does when a new client's data arrives.
